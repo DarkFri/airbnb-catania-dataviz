@@ -1,7 +1,7 @@
 # Airbnb a Catania – Analisi e visualizzazione dei dati
 
 Esame finale di Data Visualization – ITS Academy Steve Jobs, corso "A.I. & Data Analysis" (giugno 2026).
-Lavoro di gruppo.
+Lavoro di gruppo: Francesco Infarinato, Mirko Parisi.
 
 Analisi dell'offerta Airbnb a Catania in sei domande:
 
